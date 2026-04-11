@@ -11,7 +11,7 @@ dependencies = [
 [project.optional-dependencies]
 train = [
     "unsloth[colab-new]>=2024.8",
-    "transformers>=4.40",
+    "transformers>=5.5.3",
     "trl>=0.8",
     "torch>=2.0",
     "bitsandbytes>=0.43",
